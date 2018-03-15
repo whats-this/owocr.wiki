@@ -3,7 +3,7 @@ In order to install the shard (i.e. library), you will need to first add it to y
 ```yaml
 dependencies:
   owocr:
-    github: Proximyst/owocr
+    github: whats-this/owocr
     branch: master
 ```
 
